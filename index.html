@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Watch Project</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="/Assets/icon.png">
+</head>
+<body>
+    <div id="nav-bar">
+        <a href="./Assets/about.html">About</a> <!-- This section contains introduction of what is built-->
+    </div>
+    
+    <div id="container">
+        <button id="clear" class="reset-btn" onclick="resetClock()">Clear</button>  <!-- Clear button resets the display back -->
+        <h1 id="time">00:00:00</h1>    <!-- Herer we define the display element-->
+        <!-- <button id="startStop" class="start-btn" onclick="startClock(); stopClock();">Start/Stop</button>   Basically start or stop the countdown for the timer -->
+         <button id="startStop" class="start-btn">Start/Stop</button> <!-- I initially used onclick attribute here but it proving problematic so I have to rely on event listener in Javascript-->
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
